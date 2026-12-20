@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.py[cod]
+rpbot.sqlite3
+role_v2.sqlite3
+retour.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
